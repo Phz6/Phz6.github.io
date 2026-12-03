@@ -1,0 +1,23 @@
+#include <iostream>
+#include "library.h"
+using namespace std;
+
+int main() {
+    Library lib; 
+    lib.loadBooksFromFile("books.txt"); 
+    int choice;
+    do {
+        cout << "\nLibrary Menu\n1. Display all books\n2. Search book\n3. Add book\n4. Remove book\n5. Show statistics\n6. Exit\nChoice: ";
+        cin >> choice;
+        switch (choice) {
+            case 1: lib.displayAllBooks(); break;
+            case 2: lib.searchBook(); break;
+            case 3: lib.addBook(); break;
+            case 4: lib.removeBook(); break;
+            case 5: lib.showStatistics(); break;
+            case 6: cout << "Goodbye!" << endl; break;
+            default: cout << "Invalid choice." << endl;
+        }
+    } while (choice != 6);
+    return 0;
+}
