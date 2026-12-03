@@ -1,8 +1,6 @@
+#ifndef LIBRARY_H
 #define LIBRARY_H
-#include <string>
 #include "books.h"
-using namespace std;
-
 
 class Library {
 
@@ -12,10 +10,8 @@ class Library {
 
     public:
         Library();
-
-        int getBookCount() const;
         
-        void loadBooksFromFile();
+        void loadBooksFromFile(const string& filename);
         void searchBook() const;
         void displayAllBooks() const;
         void showStatistics() const;
@@ -23,3 +19,4 @@ class Library {
         void removeBook();
 
 };
+#endif
